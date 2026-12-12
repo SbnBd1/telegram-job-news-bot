@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fontenay সকালের অ্যালার্ট — চাকরি ও খবর</title>
+<style>
+:root{--bg:#f6f3ec;--card:#fff;--ink:#1d2420;--muted:#6b7570;--green:#176349;--line:#e3ddd0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:26px;margin:8px 0 4px}.sub{color:var(--muted);margin:0 0 16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button,input{font:inherit;border-radius:999px;border:1px solid var(--line);background:#fff;padding:9px 14px}
+button.active{background:var(--green);color:#fff;border-color:var(--green)}
+input{flex:1;min-width:180px}.grid{display:grid;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card h2{font-size:17px;margin:6px 0 8px;line-height:1.45}
+.card a{color:inherit;text-decoration:none}.card a:hover{color:var(--green);text-decoration:underline}
+.meta{font-size:13px;color:var(--muted)}.sum{color:#3d4842;margin:0 0 10px;line-height:1.6}
+.badge{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:#e8f2ec;color:var(--green);font-weight:700}
+.badge.news{background:#fdf0dd;color:#8a5a00}.tag{font-size:12px;color:var(--muted);margin-right:6px}
+.empty{padding:24px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>Fontenay সকালের অ্যালার্ট</h1>
+<p class="sub" id="updated">লোড হচ্ছে…</p>
+<div class="bar">
+<button data-f="all" class="active">সব</button>
+<button data-f="job">চাকরি</button>
+<button data-f="news">খবর</button>
+<input id="q" type="search" placeholder="খুঁজুন: হোটেল, CDI, RER A, CAF…">
+</div>
+<p class="sub">সরাসরি চাকরির পোস্টিং খুঁজুন: <a href="https://candidat.francetravail.fr/offres/recherche?motsCles=r%C3%A9ceptionniste%20h%C3%B4tel%20polyvalent" target="_blank" rel="noopener">France Travail</a> · <a href="https://fr.indeed.com/jobs?q=r%C3%A9ceptionniste+h%C3%B4tel&l=Fontenay-sous-Bois" target="_blank" rel="noopener">Indeed</a> · <a href="https://www.hellowork.com/fr-fr/emploi/recherche.html?q=r%C3%A9ceptionniste%20h%C3%B4tel&loc=Fontenay-sous-Bois" target="_blank" rel="noopener">Hellowork</a></p>
+<div class="grid" id="list"></div>
+<p class="sub">টেলিগ্রামে প্রতিদিন সকালে নতুনগুলো যাবে। এখানে শেষ ১২০টি রাখা আছে।</p>
+</main>
+<script>
+let ALL=[], filter="all";
+const list=document.getElementById("list");
+function esc(s){return String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function fmt(d){if(!d)return"";try{return new Date(d).toLocaleString("bn-BD",{dateStyle:"medium",timeStyle:"short"})}catch(e){return d}}
+function render(){
+ const q=document.getElementById("q").value.trim().toLowerCase();
+ const items=ALL.filter(it=>(filter==="all"||it.category===filter)&&(!q||(it.title+" "+(it.summary||"")+" "+(it.place||"")).toLowerCase().includes(q)));
+ if(!items.length){list.innerHTML='<div class="card empty">এখন কিছু নেই। কাল সকালে আবার চেক হবে।</div>';return}
+ list.innerHTML=items.map(it=>
+  '<article class="card"><span class="badge '+esc(it.category)+'">'+(it.category==="job"?"চাকরি":"খবর")+'</span> '+
+  '<span class="meta">'+esc(fmt(it.published_at||it.first_seen))+' · '+esc(it.source||"")+'</span>'+
+  '<h2><a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h2>'+
+  (it.summary?'<p class="sum">'+esc(it.summary)+'</p>':"")+
+  '<div>'+(it.place?'<span class="tag">📍 '+esc(it.place)+'</span>':"")+
+  (it.tags||[]).map(t=>'<span class="tag">#'+esc(t)+'</span>').join("")+
+  (it.is_sample?' <span class="tag">[নমুনা — টেস্ট]</span>':"")+'</div></article>').join("");
+}
+document.querySelectorAll("button[data-f]").forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll("button[data-f]").forEach(x=>x.classList.toggle("active",x===b));render()});
+document.getElementById("q").oninput=render;
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+ ALL=d.items||[];
+ document.getElementById("updated").textContent="শেষ আপডেট: "+fmt(d.generated_at)+" · মোট "+ALL.length+"টি (চাকরি "+(d.counts?d.counts.jobs:0)+", খবর "+(d.counts?d.counts.news:0)+")";
+ render();
+}).catch(()=>{document.getElementById("updated").textContent="data.json পাওয়া যায়নি — প্রথম GitHub Actions রান চললে এখানে আসবে।"});
+</script>
+</body>
+</html>
