@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-12T22:33:20.062981+00:00",
+  "generated_at": "2026-12-13T22:00:43.116673+00:00",
   "counts": {
     "jobs": 0,
-    "news": 7,
-    "new_today": 0
+    "news": 9,
+    "new_today": 2
   },
   "items": [
+    {
+      "title": "RSA : montant du revenu de solidarité active en 2026, seul ou en couple - Mediaterranee",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW03eXJrQ05yb241bkJOZWVtR2xTSVQwLVQ1ekVfclNtQ3ZUVUJyS2JHbUtWV0JGVmwyME8xcmtCRlZ0NERjMmt4dFhKaDlsaWdndHlzamh5bUU0d0VkaUh5NzYyZlpVV0QzcjlERnlXYUxVeGxuLUhmNEl1NW5FR210N3ZYME0xckFkdV9IQ2Q4cnZYME9Cc011a2NuX24ySGhaWQ?oc=5",
+      "summary": "RSA : montant du revenu de solidarité active en 2026, seul ou en couple Mediaterranee",
+      "source": "Google News · France service public",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RSA"
+      ],
+      "place": "",
+      "published_at": "2026-12-13T07:15:12+00:00",
+      "id": "5c9f6d18b49eac66",
+      "first_seen": "2026-12-13T22:00:43.116673+00:00"
+    },
     {
       "title": "Villeneuve-Loubet : retraite, CAF, impôts, le guichet itinérant fait halte ce vendredi - Economie Matin",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1hRUm9nNm50VGJoMXlscnNELXI2NmpVekVPeC1xZTl5MHpJbmpxMHFKazFqaEJwVFlRa2JPNE9HSlA1MkE2NHJZTkJBVlFPTDNCcl82MGlkeFdheGNxSUpxRDRzMXEwRHFISjFhWmhNUDh2SVlwUkdHS0hoNEg2amZmLW5DUQ?oc=5",
@@ -36,6 +51,21 @@
       "published_at": "2026-12-10T18:54:48+00:00",
       "id": "1ffec03480b868d6",
       "first_seen": "2026-12-12T06:03:21.265127+00:00"
+    },
+    {
+      "title": "Titres de séjour : « cette année, tout est allé plus vite » avec l’ouverture de créneaux en soirée à la préfecture des Hauts-de-Seine - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZUVnbzlhVWRwT1FaMHk3cU5JOWhiSURJMUZOeWFmdW1rZFFveUwtT2h3Y0hiNDBJZjdqdGN4N3gyRG5uZE9memdjUTVOSnY2YWUtTkw0MnhDUVJEZlRrVzBib1RLUDRsMGJnWW4xUDRvZVE0Nmlac0dScmI1bjhyZDBYVGtPY2R6MmRxWi1lazFCNnRBeGpOaTVGUEYxSEFEUjFIdGt5UU1zaVRZdUtaTFBmUDNibnVWN3hybnJsTjFuOVJPVWZVTFVnSnpNT1NsWHRQX1MwRGtTZlFZamRhMVcwYVdjdGRfbEJhQ2lFT3dBMHhfc05wb3VSM0lvcXdQVXgtSzVfOWxRcEU0QVFMTktiT0RRaHM5eDJGSExhSV94MVMwYmZKc3BXSHpWSTkwN0JPclJn?oc=5",
+      "summary": "Titres de séjour : « cette année, tout est allé plus vite » avec l’ouverture de créneaux en soirée à la préfecture des Hauts-de-Seine Le Parisien",
+      "source": "Google News · préfecture / ANEF",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "préfecture"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-08T14:00:26+00:00",
+      "id": "1db46e3b9f2ff260",
+      "first_seen": "2026-12-13T22:00:43.116673+00:00"
     },
     {
       "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 7 au 13 décembre 2026 - Sortir à Paris",
