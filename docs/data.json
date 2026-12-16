@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-15T02:22:08.891540+00:00",
+  "generated_at": "2026-12-16T02:30:05.709033+00:00",
   "counts": {
     "jobs": 0,
-    "news": 10,
-    "new_today": 1
+    "news": 12,
+    "new_today": 2
   },
   "items": [
+    {
+      "title": "RSA : faut-il encore prévenir France Travail quand vous déménagez ? Depuis le 28 novembre, non - Actual Immo",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsaVlqUm1aTUJubnJLenU3Si0yaHhNdW42ZlVad3ZWUTZHbzUyb2VRaXRyZHBwdUxXWlIwM05acXJZZ1lfeDRZRWstbnBGc05jTXU3Znk5cnlwM1oxUWNFZ0FQS0pBZ0R6bnc?oc=5",
+      "summary": "RSA : faut-il encore prévenir France Travail quand vous déménagez ? Depuis le 28 novembre, non Actual Immo",
+      "source": "Google News · France service public",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "France Travail",
+        "RSA"
+      ],
+      "place": "",
+      "published_at": "2026-12-15T08:02:00+00:00",
+      "id": "681051e65d0254e0",
+      "first_seen": "2026-12-16T02:30:05.709033+00:00"
+    },
     {
       "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 14 au 20 décembre 2026 - Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2tjb3YwMExwUE9FUDFXT1pyemp6ektFUzVMVHE4eFI1N1MycE5mWTNPai11cU8zNkhlQ3ppa19YZDRFeWUwTmdFR2JJYWd6T0RPMVExcHJlOUl3YTJfaFJIT1ZRT1MzNXVwVWRTdjhQd2hFczcyRUJkaXdRN0txZGJGQkRXcko3WWljVjAwU3FodGQwYTdSQ2lNXzJNSjF0b0dELXJ4WUNza2xURXZBcVEwWnI1ZjhqYlpoU0RxNDRnMmdFUE9YQWFubUoycVdOeVRWY2RaTHNhLUhGeXNDZ0lRWU0tWUVuV0dBZQ?oc=5",
@@ -20,6 +36,19 @@
       "published_at": "2026-12-15T00:50:40+00:00",
       "id": "c731bdab18325b0d",
       "first_seen": "2026-12-15T02:22:08.891540+00:00"
+    },
+    {
+      "title": "Quelles perturbations prévoir pour la RATP et la SNCF cette semaine à Paris - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNzNFemYwMmlBWHlPNjRDdEE4NmJCczR6ODZydmo5ZkxNcWxYeUZncGxueTdELXBuM2VtaDFjYVpKY2luUXhuSzUtQm1vdEVTWXktWG5kdThYT0U4elU3dmUtc2hrQm44TEpMZkd4RGFZMmY1bDIyRGxQS0x5Sll6WHo0WkVNT3BSdFUtV19mVWNuOXVQYzZ0NVZ1WjZ2eElqWlNmR3FXMA?oc=5",
+      "summary": "Quelles perturbations prévoir pour la RATP et la SNCF cette semaine à Paris 20 Minutes",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [],
+      "place": "Paris",
+      "published_at": "2026-12-13T22:55:00+00:00",
+      "id": "ecf936d97010dbe2",
+      "first_seen": "2026-12-16T02:30:05.709033+00:00"
     },
     {
       "title": "RSA : montant du revenu de solidarité active en 2026, seul ou en couple - Mediaterranee",
