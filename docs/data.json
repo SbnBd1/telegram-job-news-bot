@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T02:30:05.709033+00:00",
+  "generated_at": "2026-12-16T17:27:05.276277+00:00",
   "counts": {
     "jobs": 0,
-    "news": 12,
+    "news": 14,
     "new_today": 2
   },
   "items": [
@@ -36,6 +36,37 @@
       "published_at": "2026-12-15T00:50:40+00:00",
       "id": "c731bdab18325b0d",
       "first_seen": "2026-12-15T02:22:08.891540+00:00"
+    },
+    {
+      "title": "Grève SNCF du mardi 15 décembre : RER A, Transilien L et J… Le détail des perturbations en Île-de-France, ligne par ligne - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNamNkU2dnTjEtSm9MMWxQX1o3YWxQU1ZNdUxRZlBJWHlJS1pEY0hUNEJZSWpBUzZES3pJQlRlV0tTU0R2QjVRTmtmZDdfb2lEeVRHZks2b05ZSnlySHZtSzlydTExSXk4X3cyYnJxWHR1UGVidC1mWGp4eVAzZjcwd0t4VmlGbDh5UFRTZnhUcUNSVWJXYW5INEFFX1ZJMWh4dXVmTjlsaXJOTVJJdld2MFRvNVNxeE0taC1hc1FlcmtGMEdRNjFiUVRXelJUa1Z5bUFSdVVqMTlaV2VlSDJZYUZHNmVjM2dQaXJob3JJd3I5VDVfOV90WjhJUVNCbi1XcE9JS0MtZFRqN3dYWlBB?oc=5",
+      "summary": "Grève SNCF du mardi 15 décembre : RER A, Transilien L et J… Le détail des perturbations en Île-de-France, ligne par ligne Le Parisien",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-14T15:36:04+00:00",
+      "id": "e6a0ebd99312390d",
+      "first_seen": "2026-12-16T17:27:05.276277+00:00"
+    },
+    {
+      "title": "Prime de Noël 2026 CAF : montant et versement le 15 décembre - Aide-Sociale.fr",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Rk1XN3ZPcVN3dHVFN01nUnJMNk5sTGpxNFZpYzRXREpFaFdJRldhbFRUZ1NVUkVPMWhPeFdueFA2dElPaVpFNkN3ZEo5YXdadzdKUWhYSDMzQQ?oc=5",
+      "summary": "Prime de Noël 2026 CAF : montant et versement le 15 décembre Aide-Sociale.fr",
+      "source": "Google News · France service public",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "CAF",
+        "prime"
+      ],
+      "place": "",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "id": "703f2de83558fd81",
+      "first_seen": "2026-12-16T17:27:05.276277+00:00"
     },
     {
       "title": "Quelles perturbations prévoir pour la RATP et la SNCF cette semaine à Paris - 20 Minutes",
