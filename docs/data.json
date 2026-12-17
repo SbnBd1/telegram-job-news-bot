@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-16T17:27:05.276277+00:00",
+  "generated_at": "2026-12-17T13:35:39.543124+00:00",
   "counts": {
     "jobs": 0,
-    "news": 14,
-    "new_today": 2
+    "news": 15,
+    "new_today": 1
   },
   "items": [
+    {
+      "title": "Métro, RER : lignes à éviter ce week-end des 19 et 20 décembre à Paris et en Ile-de-France - Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQanhLWk5fNkVYd1d2VlUxNTlyQVpHUG55dC1fUzl2RFh5LXhpdDJOUlNkWEo2a25vZnpmRS1MLVlXSkV3ZWhrU05EYktXSDVqOF9qSGhtbFNJSlpfWWJqcHM3U0hiQkZnQk9hSEcweENJSFE2SDVtS3M2cUJTUzc2aks1a1dVcTQ1MEZ0bDY3NmpoRnJlOEpsNGg2R0hONU40bHFsY3dnQUV0eU4zdUZQUFZNcGNhVTVvaVBQMXFQV0tLWG5mMGVZNVZQakhVY01pMnNhU1JYNmJsNERDdjNPUTdxLWFDdw?oc=5",
+      "summary": "Métro, RER : lignes à éviter ce week-end des 19 et 20 décembre à Paris et en Ile-de-France Sortir à Paris",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-17T07:49:50+00:00",
+      "id": "2ae2dce6c4c7961d",
+      "first_seen": "2026-12-17T13:35:39.543124+00:00"
+    },
     {
       "title": "RSA : faut-il encore prévenir France Travail quand vous déménagez ? Depuis le 28 novembre, non - Actual Immo",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsaVlqUm1aTUJubnJLenU3Si0yaHhNdW42ZlVad3ZWUTZHbzUyb2VRaXRyZHBwdUxXWlIwM05acXJZZ1lfeDRZRWstbnBGc05jTXU3Znk5cnlwM1oxUWNFZ0FQS0pBZ0R6bnc?oc=5",
