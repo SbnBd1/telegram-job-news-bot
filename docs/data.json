@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-18T13:07:54.729871+00:00",
+  "generated_at": "2026-12-19T12:36:50.467484+00:00",
   "counts": {
     "jobs": 0,
-    "news": 15,
-    "new_today": 0
+    "news": 18,
+    "new_today": 3
   },
   "items": [
+    {
+      "title": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées - Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1h5ODFlQTZLZVF3MTJaZXljZVF3Y3J3UHdZN3ZRZ3RZOHFva21xZGVyNWQ4eEQxMTE3SERLZnF1UzNxa0IzRlhsSC1mZEhiNnNnT24xTFd5UGkyUlNiN1NWUUJ3U2xncHBjT0FLNUVHT3gtTlVRZmpkVURqSkNwR1FoNkNLWndOTmxhVGFQWVk1WjVZeVJLMW1TcTVLLUxZcERlMDlscVhodkxYMTVHbnlEQnV4VFdFTk5nZVBucmxOQlh3dHVGU3JkQjBfSy1DQVE?oc=5",
+      "summary": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées Sortir à Paris",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-18T20:55:31+00:00",
+      "id": "be8a7da47d67d69c",
+      "first_seen": "2026-12-19T12:36:50.467484+00:00"
+    },
+    {
+      "title": "Manifestation du 19 décembre à Paris : stations de métro et gares RER fermées, la ligne A en partie coupée... les prévisions pour samedi - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQU2tyYmltOHdIVWhYamFsWTdzNXQ2TUtiRl9QMDJKYzdFQ0E0NlE2LVVxVUtmamJsLXR3dkNESFZpVWUzSFZUd3FVOGpOcUJlVGlsU2JDcDJKZDlPWnlGbEUyS0d1NTlQZjhaNXhLT0dKTDNyRTVqb1B1aVZfc0NYNnR5ajBhcXRfQlJIUWFOUGNHQUhhUkpwV1E1X09zZ1VBbmxOYWE4UFVxN1BYZ2poMWpNUFBoNnVlX3REUlk0cWhqVmRSSmJTancxVHU3TnNJTGQ5bDV3TjhJbmVDMkFTOWpDLUJuanZlWm1wXzU3ZEd0bTRCSGJEV2pVZ0d0WTdfN3pCaGhOblYyTWFfemNPZ0MzOVc3dnA0M3pZT0VVYjZKM2lWQ3ZwbS10Tnk4cjlQLWR1cWd6YzdVbG5JVlpwWkxPZlp4dDVDNUF5RkQ4V3VDUjg1d2VNSjFyTElWS0dsZGc?oc=5",
+      "summary": "Manifestation du 19 décembre à Paris : stations de métro et gares RER fermées, la ligne A en partie coupée... les prévisions pour samedi Le Parisien",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-18T17:39:15+00:00",
+      "id": "b9dac632a86dfed6",
+      "first_seen": "2026-12-19T12:36:50.467484+00:00"
+    },
     {
       "title": "Métro, RER : lignes à éviter ce week-end des 19 et 20 décembre à Paris et en Ile-de-France - Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQanhLWk5fNkVYd1d2VlUxNTlyQVpHUG55dC1fUzl2RFh5LXhpdDJOUlNkWEo2a25vZnpmRS1MLVlXSkV3ZWhrU05EYktXSDVqOF9qSGhtbFNJSlpfWWJqcHM3U0hiQkZnQk9hSEcweENJSFE2SDVtS3M2cUJTUzc2aks1a1dVcTQ1MEZ0bDY3NmpoRnJlOEpsNGg2R0hONU40bHFsY3dnQUV0eU4zdUZQUFZNcGNhVTVvaVBQMXFQV0tLWG5mMGVZNVZQakhVY01pMnNhU1JYNmJsNERDdjNPUTdxLWFDdw?oc=5",
@@ -20,6 +50,19 @@
       "published_at": "2026-12-17T07:49:50+00:00",
       "id": "2ae2dce6c4c7961d",
       "first_seen": "2026-12-17T13:35:39.543124+00:00"
+    },
+    {
+      "title": "Fontenay-sous-Bois (94) : Résultats municipales 2026 - 1er tour et 2nd tour - mesinfos",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0o3b2JVamZFV0lFdXF2WURMdE1qM09NZGRrMmhfY3BIQXVYZEZVYnFtVGt4QlhpWk1yZ3dVZ3lVaWtaUkttb1o5RUFsMmhYakZzcVlwMXJkYnR5X0ZKZWxRekQ5RmIwWkhBVVBXYjdiNzhQdU5JakkwVU5HMXl2WkY4SQ?oc=5",
+      "summary": "Fontenay-sous-Bois (94) : Résultats municipales 2026 - 1er tour et 2nd tour mesinfos",
+      "source": "Google News · Fontenay / 94",
+      "is_sample": false,
+      "category": "news",
+      "tags": [],
+      "place": "Fontenay-sous-Bois",
+      "published_at": "2026-12-15T12:49:13+00:00",
+      "id": "3576f051b6bcb2ba",
+      "first_seen": "2026-12-19T12:36:50.467484+00:00"
     },
     {
       "title": "RSA : faut-il encore prévenir France Travail quand vous déménagez ? Depuis le 28 novembre, non - Actual Immo",
