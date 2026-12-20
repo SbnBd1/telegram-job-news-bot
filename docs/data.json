@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T12:36:50.467484+00:00",
+  "generated_at": "2026-12-20T12:43:18.158930+00:00",
   "counts": {
     "jobs": 0,
-    "news": 18,
-    "new_today": 3
+    "news": 19,
+    "new_today": 1
   },
   "items": [
     {
@@ -50,6 +50,21 @@
       "published_at": "2026-12-17T07:49:50+00:00",
       "id": "2ae2dce6c4c7961d",
       "first_seen": "2026-12-17T13:35:39.543124+00:00"
+    },
+    {
+      "title": "APL : le gel de 2027 voté au Sénat, avec une aide dégressive pour les étudiants de familles aisées - Actual Immo",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rbEYtdk8wVS05VWpsanJzNWVGR1JqdUQ0NE0tb0lfM2JEVUxvOW5McDBaaHVpTkxpWW5GZHl3Y192OU8zckE?oc=5",
+      "summary": "APL : le gel de 2027 voté au Sénat, avec une aide dégressive pour les étudiants de familles aisées Actual Immo",
+      "source": "Google News · France service public",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "APL"
+      ],
+      "place": "",
+      "published_at": "2026-12-16T09:07:54+00:00",
+      "id": "8d7f22c0c8c202d1",
+      "first_seen": "2026-12-20T12:43:18.158930+00:00"
     },
     {
       "title": "Fontenay-sous-Bois (94) : Résultats municipales 2026 - 1er tour et 2nd tour - mesinfos",
