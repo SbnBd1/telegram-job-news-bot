@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-20T12:43:18.158930+00:00",
+  "generated_at": "2026-12-21T15:54:37.645899+00:00",
   "counts": {
     "jobs": 0,
-    "news": 19,
-    "new_today": 1
+    "news": 21,
+    "new_today": 2
   },
   "items": [
+    {
+      "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 21 au 27 décembre 2026 - Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeTBKZ3Q2NmxJVzYwTmN3c3V2T2hGbDJ3bXNxZU4wQkpBTmhfSU5tN3R4MExlMGRUb0NGdjhoUnBKU0ZkdG91RW5iZ2FGMngwenNzSmcwYlJMVkZJQnJLT1FNV2VIaXUxQy1NeWxKQzBucDJ0MnBUN1VnV2lnWHN1OXpydVpaMDJwem16MTlBOUdwcTVEVlBvaUFhcGt6N0htc1B3alZiUXJjaTF4ZDFRYlFCRXVCTFJxUW9xMzItdlVvTHhjQ0dsRHdXWkVVczVHZi11aG04amh0cUM3V0Z2YlR0U2VPRW1oSHBjVg?oc=5",
+      "summary": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 21 au 27 décembre 2026 Sortir à Paris",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-21T12:47:13+00:00",
+      "id": "23f9e0ba0a42cc2a",
+      "first_seen": "2026-12-21T15:54:37.645899+00:00"
+    },
     {
       "title": "Manifestation du 19 décembre à Paris : 21 stations de métro et RER fermées - Sortir à Paris",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1h5ODFlQTZLZVF3MTJaZXljZVF3Y3J3UHdZN3ZRZ3RZOHFva21xZGVyNWQ4eEQxMTE3SERLZnF1UzNxa0IzRlhsSC1mZEhiNnNnT24xTFd5UGkyUlNiN1NWUUJ3U2xncHBjT0FLNUVHT3gtTlVRZmpkVURqSkNwR1FoNkNLWndOTmxhVGFQWVk1WjVZeVJLMW1TcTVLLUxZcERlMDlscVhodkxYMTVHbnlEQnV4VFdFTk5nZVBucmxOQlh3dHVGU3JkQjBfSy1DQVE?oc=5",
@@ -65,6 +80,21 @@
       "published_at": "2026-12-16T09:07:54+00:00",
       "id": "8d7f22c0c8c202d1",
       "first_seen": "2026-12-20T12:43:18.158930+00:00"
+    },
+    {
+      "title": "Transilien L, RER A... la grève se poursuit, des perturbations à prévoir au moins jusqu’à vendredi et des voyageurs à bout - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNbkNaVWJTOTRyaTJDOHdwOUtnTDlDcjNqNENDWlB4MUZFMTNjcHhDdnNIalhVNkkyZGZKWWhnQnVtOUdrOXFCdGVxeXM0Ny1Qa01zR2FWbk5OWWhHTkUwZWx0bFZwUkRoeHpkZ2ZOM256ZWwwVFBkemVaZTlRakVZOGtMMGJObEpmdTlTNGJsSkx1c2ZyazJpRWs3dEZ0QnoxemJwTDFzLTJ6MUgtdDNzc0s2UVhNaHY0Z3N2UGpFdVRoXzZjcEZSeExlX19Sck9oQ2ZqOWpPYjRpSnJ5U05IOHg4R1pIZV9mcGl0Z1FpM1Ixd1RNMWZrN2k1dVB6MTBwZUxVMkY3b05xenpqbTZSLXJ4WUVwakZ1S0ZTeDdjOGt6LWJMdHdvMG5sMA?oc=5",
+      "summary": "Transilien L, RER A... la grève se poursuit, des perturbations à prévoir au moins jusqu’à vendredi et des voyageurs à bout Le Parisien",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-15T19:19:57+00:00",
+      "id": "d2caeaec756c5bbf",
+      "first_seen": "2026-12-21T15:54:37.645899+00:00"
     },
     {
       "title": "Fontenay-sous-Bois (94) : Résultats municipales 2026 - 1er tour et 2nd tour - mesinfos",
