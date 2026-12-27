@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T13:31:29.237683+00:00",
+  "generated_at": "2026-12-27T13:45:13.045177+00:00",
   "counts": {
     "jobs": 0,
-    "news": 23,
-    "new_today": 0
+    "news": 25,
+    "new_today": 2
   },
   "items": [
     {
@@ -23,6 +23,21 @@
       "first_seen": "2026-12-24T14:11:15.405474+00:00"
     },
     {
+      "title": "APL : le gel de 2027 est adopté, et certains étudiants de familles aisées perdront l'aide - Actual Immo",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rbEYtdk8wVS05VWpsanJzNWVGR1JqdUQ0NE0tb0lfM2JEVUxvOW5McDBaaHVpTkxpWW5GZHl3Y192OU8zckE?oc=5",
+      "summary": "APL : le gel de 2027 est adopté, et certains étudiants de familles aisées perdront l'aide Actual Immo",
+      "source": "Google News · France service public",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "APL"
+      ],
+      "place": "",
+      "published_at": "2026-12-23T09:12:23+00:00",
+      "id": "8edb06d128e21f00",
+      "first_seen": "2026-12-27T13:45:13.045177+00:00"
+    },
+    {
       "title": "Villeneuve-Saint-Georges : la voiture de la DRH incendiée à son domicile sur fond de tensions à la mairie - Le Parisien",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTFpTSEs5S1JVQzgweXBYdHdRZWtmWmdzWWdzYU5kcjBJamxJYmNxRDNuX1UzY1lJR0pndkJ0UUxHanpCblV2aHMwME0yX1l4RlVmbXZqcG5qUjVwNGplUGZ3b1FldGp5YjRLODhnT0k4Mi1nd2xsa0VEZVczQWNOUE5sM1BLM1ROMklwY3FGZjZ2Q1JRTWhLd2ZpbnhKODVmRlItWGNJdHo5dGVCSWdRZjNBWWhfRXA2Z3BEdkhMV3poeDdBdU11NnhycFR0aUlZWG5RTTdiUC1XYURIb2RLSWtpWnVsS2F2bExNTzhySm5YNTdGZ0plVFdsNVhqREc2LXNCejRZdE1nZzd4MmhMNjRyNzJRZw?oc=5",
       "summary": "Villeneuve-Saint-Georges : la voiture de la DRH incendiée à son domicile sur fond de tensions à la mairie Le Parisien",
@@ -36,6 +51,21 @@
       "published_at": "2026-12-22T17:15:23+00:00",
       "id": "cb87256ba00600fd",
       "first_seen": "2026-12-24T14:11:15.405474+00:00"
+    },
+    {
+      "title": "Grève SNCF et incendie : Transilien L, RER A et B... trafic interrompu et moins de trains, les prévisions de trafic pour le mardi 22 décembre - Le Parisien",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNZmtLckZrWjdBa2JzQldWUkZrYy1HRkEzWFAtUFlOd3VIRElMNlNvQlc5RnU2ZnVqeEFlQ29wOFpONGNqUlNzUzhxaWo1RW8xSG1yUU90RXotaGUyUWZZdzVud0txWUZaeWs1MVBsTmVvMUdYTW01SmkzUlJfVmotUjVKdUkzY0dZX0tsUVdWNE8wQkRCQ0ZwZThYRFF0ZS1KSFJzS2pMdlhjUDJzY3kxUGVYYkdsWTFJdGxHbU5nUFRnN3hLZ3haTUQxUWMwMkNQVHJkNGVia25OTHNZRTRFRWVVdElhM1VvQXN0MkR4RFVTTzczamVLMU1GWEZUbmtraFBaYXl4SkFzc2lYcl9yMTlKQmhSWWdJV3hBWGg0Zncwbkt0aW51SUhoM1czSFVJTlRHSGhkWDlPVlI3RTROcnRqSDlTeE16T2VQM3Q1OWpRWGdXbTdUc2dKNA?oc=5",
+      "summary": "Grève SNCF et incendie : Transilien L, RER A et B... trafic interrompu et moins de trains, les prévisions de trafic pour le mardi 22 décembre Le Parisien",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-21T16:04:24+00:00",
+      "id": "0198d351988c0adc",
+      "first_seen": "2026-12-27T13:45:13.045177+00:00"
     },
     {
       "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 21 au 27 décembre 2026 - Sortir à Paris",
