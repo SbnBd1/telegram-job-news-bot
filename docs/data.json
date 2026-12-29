@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T17:03:21.544868+00:00",
+  "generated_at": "2026-12-29T15:17:20.433695+00:00",
   "counts": {
     "jobs": 0,
-    "news": 27,
-    "new_today": 2
+    "news": 28,
+    "new_today": 1
   },
   "items": [
     {
@@ -64,6 +64,21 @@
       "published_at": "2026-12-23T09:12:23+00:00",
       "id": "8edb06d128e21f00",
       "first_seen": "2026-12-27T13:45:13.045177+00:00"
+    },
+    {
+      "title": "Métro, RER : lignes à éviter ce week-end des 26 et 27 décembre à Paris et en Ile-de-France - Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRHVRNUE1Qmc2blI3VTFpdmpWNVFtZWpUUWhld0x4RmR1UVVVRVowN0Q3MzdzT2pWbU40UUN4WUpEN09PSXFaYnJzR2RWUnpnaTRDejhGQ01CZVZrcDVkbDh1LUpfTXc5SGxmMnFPeWVwbTlGV28zeGVzRzdDdmZmb0ZDUE1WMXYzYnZqUHZNdkEyNGZoVThNTnpldjVhWmRNX0RuUFZvUHgtcXNIWG04VlB0Mmg3N0w2QUtRS01Ma0YzcmhpaUpDMmxKTXR0elN3Y3lhWGZjZ2VHSXR2elFoVld1V2x0Zw?oc=5",
+      "summary": "Métro, RER : lignes à éviter ce week-end des 26 et 27 décembre à Paris et en Ile-de-France Sortir à Paris",
+      "source": "Google News · RER A / transports",
+      "is_sample": false,
+      "category": "news",
+      "tags": [
+        "RER"
+      ],
+      "place": "Paris",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "id": "66e30442bca72f53",
+      "first_seen": "2026-12-29T15:17:20.433695+00:00"
     },
     {
       "title": "Villeneuve-Saint-Georges : la voiture de la DRH incendiée à son domicile sur fond de tensions à la mairie - Le Parisien",
